@@ -1,7 +1,7 @@
 <div align="center">
 
 # Software Engineering & Project Management
-Developing Questions & UML Diagrams
+Developing Questions and Answers & UML Diagrams
 
 </div>
 
