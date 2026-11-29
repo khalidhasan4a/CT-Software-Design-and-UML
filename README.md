@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/80f046e0-35df-4e80-b1e1-996df091c4c8" /><div align="center">
 
 # 🧠 Software Engineering & Project Management: Developing Questions
 
@@ -278,7 +278,7 @@ The **three core roles** within a Scrum team are:
 
 ---
 
-## 📄 Embedded Answer Script PDF
+## 📄 Answer Script PDF
 
 [ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/user-attachments/files/35569198/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
 
@@ -313,3 +313,14 @@ Professor, Department of ICT, MBSTU
 [ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/user-attachments/files/35568971/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
 
 https://khalidhasan4a.github.io/ict3107/index.html#class
+
+SS : 
+
+<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/61f46848-af26-43ff-94ce-12695c12cf16" />
+
+<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/9317fa07-5e41-44cb-84b0-a0937c34f67e" />
+
+<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/b8707df1-7e1d-4fde-b72e-3ce004848abf" />
+
+<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/41f6bb45-d9c2-4643-a349-099d9d3de028" />
+
