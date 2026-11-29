@@ -1,6 +1,6 @@
 <div align="center">
 
-# Software Engineering & Project Management: Developing Questions
+# Software Engineering & Project Management: Developing Questions & UML Diagrams
 
 </div>
 
