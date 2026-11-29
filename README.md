@@ -307,10 +307,11 @@ The **three core roles** within a Scrum team are:
 > 📥 **Direct PDF Link:** [ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/user-attachments/files/35572238/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
 
 
-<object data="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px">
-  <embed src="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px" />
-  <p>Your browser does not support inline PDFs. <a href="[./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/khalidhasan4a/CT-Software-Design-and-UML/blob/main/Answer%20Questions/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)">Click here to view or download the PDF</a>.</p>
+<object data="https://raw.githubusercontent.com/khalidhasan4a/CT-Software-Design-and-UML/main/Answer%20Questions/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px">
+  <embed src="https://raw.githubusercontent.com/khalidhasan4a/CT-Software-Design-and-UML/main/Answer%20Questions/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px" />
+  <p>Your browser does not support inline PDFs. <a href="https://github.com/khalidhasan4a/CT-Software-Design-and-UML/blob/main/Answer%20Questions/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf">Click here to view or download the PDF</a>.</p>
 </object>
+
 
 ---
 
