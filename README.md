@@ -1,4 +1,6 @@
-# Software Engineering & Project Management: Developing Questions
+<div align="center">
+
+# 🧠 Software Engineering & Project Management: Developing Questions
 
 </div>
 
@@ -6,8 +8,8 @@
 
 ## 📑 Table of Contents
 
-1. [🗺️ Question–Topic–CO Mapping](#️-questiontopicco-mapping)
-2. [📝 Question Paper](#-question-paper)
+1. [🗺️ Question–Topic–CO Mapping](#questiontopicco-mapping)
+2. [📝 Question Paper](#question-paper)
 3. Answers
    - [Q1 Software Engineering Definition](#q1-software-engineering-definition-2-marks)
    - [Q2 Functional & Non-Functional Requirements](#q2-functional--non-functional-requirements-2-marks)
@@ -20,15 +22,15 @@
    - [Q9 Types of Software Maintenance](#q9-types-of-software-maintenance-5-marks)
    - [Q10 Online Food Ordering System (Requirements & Use Case)](#q10-online-food-ordering-system-requirements--use-case-5-marks)
    - [Q11 Black-Box Test Case Design (EP & BVA)](#q11-black-box-test-case-design-ep--bva-5-marks)
-4. [⏱️ Time Plan](#️-time-plan)
-5. [📄 Embedded Answer Script PDF](#-embedded-answer-script-pdf)
+4. [⏱️ Time Plan](#time-plan)
+5. [📄 Embedded Answer Script PDF](#embedded-answer-script-pdf)
 
 ---
 
 ## 🗺️ Question–Topic–CO Mapping
 
 | Q | Topic | Marks | CO | Bloom |
-| :-: | :--- | :-: | :-: | :-: |
+| :---: | :--- | :---: | :---: | :---: |
 | 1 | Software Engineering Definition | 2 | CO1 | C1 |
 | 2 | Functional & Non-Functional Requirements | 2 | CO2 | C1 |
 | 3 | Types of UML Diagrams | 2 | CO3 | C1 |
@@ -144,17 +146,14 @@ The **three core roles** within a Scrum team are:
 ### Q7. Requirements Gathering & Specification (5 marks)
 
 **1. Gathering Requirements via Interviews**
-
 * Analysts conduct **structured** (predefined questions) or **unstructured** (open-ended) discussions with stakeholders such as clients, managers, and end-users.
 * This direct interaction uncovers business objectives, daily workflows, domain constraints, and user expectations.
 
 **2. Gathering Requirements via Use Cases**
-
 * Analysts identify **external actors** (users or connected systems) and document step-by-step interactions between each actor and the system to achieve a specific goal.
 * Examining both **normal flows** and **exception flows** systematically reveals required system functionalities.
 
 **Why is a Clear Requirements Specification Important?**
-
 * **Prevents Miscommunication:** Aligns expectations between clients and the development team.
 * **Reduces Rework:** Minimizes expensive design and coding fixes during later development stages.
 * **Contractual Baseline:** Serves as a formal agreement on project scope and deliverables.
@@ -194,19 +193,17 @@ The **three core roles** within a Scrum team are:
 #### (a) Functional and Non-Functional Requirements
 
 **Functional Requirements:**
-
 1. The system shall allow customers to browse and search available food items by category or restaurant.
 2. The system shall allow customers to add selected items to a shopping cart and place an order.
 3. The system shall process online payments via card or mobile wallet and generate an order confirmation.
 
 **Non-Functional Requirements:**
-
 1. **Performance:** Menu and search pages shall load within $2$ seconds for up to $5,000$ concurrent users.
 2. **Security:** All online payment transactions must be encrypted using TLS/SSL security protocols.
 
 #### (b) UML Use Case Diagram
 
-```
+```text
                  ┌──────────────────────────────────────────────┐
                  │         Online Food Ordering System          │
                  │                                              │
@@ -236,7 +233,6 @@ The **three core roles** within a Scrum team are:
 ### Q11. Black-Box Test Case Design (EP & BVA) (5 marks)
 
 **Partition Analysis**
-
 * **Valid Equivalence Partitions:**
   * $[0, 39] \rightarrow \text{Grade F}$
   * $[40, 59] \rightarrow \text{Grade C}$
@@ -260,7 +256,7 @@ The **three core roles** within a Scrum team are:
 ## ⏱️ Time Plan
 
 | Q | Marks | Suggested Time |
-| :-: | :-: | :-: |
+| :---: | :---: | :---: |
 | 1 | 2 | 3 min |
 | 2 | 2 | 3 min |
 | 3 | 2 | 3 min |
@@ -276,17 +272,20 @@ The **three core roles** within a Scrum team are:
 
 ---
 
-## 📄 Answer Script PDF
+## 📄 Embedded Answer Script PDF
 
-[ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/user-attachments/files/35569198/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
+> 📥 **Direct PDF Link:** [View / Download Class Test 01 Answer Script (`ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf`)](./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
 
+<object data="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px">
+  <embed src="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px" />
+  <p>Your browser does not support inline PDFs. <a href="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf">Click here to view or download the PDF</a>.</p>
+</object>
 
 ---
 
 <div align="center">
 
-## UML Diagram Tutorial 
-https://khalidhasan4a.github.io/ict3107/index.html#class
+## UML Diagram Tutorial : https://khalidhasan4a.github.io/ict3107/index.html#class
 
 </div>
 
@@ -305,23 +304,3 @@ Dr. Ziaur Rahman
 Professor, Department of ICT, MBSTU
 
 </div>
-
-
-# CT-Software-Design-and-UML
-
-[ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/user-attachments/files/35568971/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
-
-https://khalidhasan4a.github.io/ict3107/index.html#class
-
-Question Answer SS : 
-
-<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/61f46848-af26-43ff-94ce-12695c12cf16" />
-
-<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/9317fa07-5e41-44cb-84b0-a0937c34f67e" />
-
-<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/b8707df1-7e1d-4fde-b72e-3ce004848abf" />
-
-<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/41f6bb45-d9c2-4643-a349-099d9d3de028" />
-
-<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/9cd1cd64-6014-4116-a1a1-b016a655ec9a" />
-
