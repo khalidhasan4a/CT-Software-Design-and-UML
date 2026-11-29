@@ -285,7 +285,8 @@ The **three core roles** within a Scrum team are:
 
 <div align="center">
 
-## UML Diagram Tutorial : https://khalidhasan4a.github.io/ict3107/index.html#class
+## UML Diagram Tutorial 
+https://khalidhasan4a.github.io/ict3107/index.html#class
 
 </div>
 
