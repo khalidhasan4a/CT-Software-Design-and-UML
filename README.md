@@ -1,6 +1,4 @@
-<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/80f046e0-35df-4e80-b1e1-996df091c4c8" /><div align="center">
-
-# 🧠 Software Engineering & Project Management: Developing Questions
+# Software Engineering & Project Management: Developing Questions
 
 </div>
 
