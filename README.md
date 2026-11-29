@@ -325,14 +325,14 @@ The **three core roles** within a Scrum team are:
 
 **Submitted By**
 
-Name: `Md. Khalid Hasan`
-ID: `IT24013`
-Session: `2023-24`
+Name: `Md. Khalid Hasan`<br>
+ID: `IT24013`<br>
+Session: `2023-24`<br>
 Department of ICT, MBSTU
 
 **Supervised By**
 
-Dr. Ziaur Rahman
+Dr. Ziaur Rahman<br>
 Professor, Department of ICT, MBSTU
 
 </div>
