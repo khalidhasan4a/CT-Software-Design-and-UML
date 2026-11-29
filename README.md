@@ -274,7 +274,10 @@ The **three core roles** within a Scrum team are:
 
 ## 📄 Embedded Answer Script PDF
 
-> 📥 **Direct PDF Link:** [View / Download Class Test 01 Answer Script (`ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf`)](./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
+> 📥 **Direct PDF Link:**
+
+[ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/user-attachments/files/35572085/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
+
 
 <object data="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px">
   <embed src="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px" />
