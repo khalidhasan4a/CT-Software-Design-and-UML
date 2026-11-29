@@ -280,7 +280,8 @@ The **three core roles** within a Scrum team are:
 
 ## 📄 Embedded Answer Script PDF
 
-[![View Answer Script PDF](https://img.shields.io/badge/📄_Class_Test_01_Answer_Script-View_/_Download_PDF-blue?style=for-the-badge)](./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
+[ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf](https://github.com/user-attachments/files/35569198/ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf)
+
 
 <object data="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px">
   <embed src="./ICT3107_Class_Test_01_Answer_Script_IT24013-v2.pdf" type="application/pdf" width="100%" height="750px" />
