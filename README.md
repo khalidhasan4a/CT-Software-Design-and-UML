@@ -314,7 +314,7 @@ Professor, Department of ICT, MBSTU
 
 https://khalidhasan4a.github.io/ict3107/index.html#class
 
-SS : 
+Question Answer SS : 
 
 <img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/61f46848-af26-43ff-94ce-12695c12cf16" />
 
@@ -323,4 +323,6 @@ SS :
 <img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/b8707df1-7e1d-4fde-b72e-3ce004848abf" />
 
 <img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/41f6bb45-d9c2-4643-a349-099d9d3de028" />
+
+<img width="1236" height="1600" alt="image" src="https://github.com/user-attachments/assets/9cd1cd64-6014-4116-a1a1-b016a655ec9a" />
 
